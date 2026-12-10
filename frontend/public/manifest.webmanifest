@@ -1,0 +1,18 @@
+{
+  "name": "FINDIT AI \u2014 Lost & Found Detective",
+  "short_name": "FINDIT AI",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#090b16",
+  "theme_color": "#090b16",
+  "description": "AI-assisted lost and found matching",
+  "icons": [
+    {
+      "src": "/findit-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
