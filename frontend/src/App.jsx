@@ -1,6 +1,6 @@
 import React,{useEffect,useMemo,useState} from 'react';
 import {Search,Plus,LayoutDashboard,Package,ScanSearch,Bell,ShieldCheck,MapPin,CalendarDays,ArrowUpRight,UploadCloud,Menu,X,RefreshCw,Sparkles,CheckCircle2,AlertCircle,Smartphone,Sun,Moon,ArrowRight} from 'lucide-react';
-const API='http://127.0.0.1:8000';
+const API = 'https://findit-ai-y1wp.onrender.com';
 const demo=[
 {id:'D-101',kind:'lost',title:'Black wallet',category:'Wallet',description:'Black leather wallet with initials R C and a small family photo inside.',location:'Library, Block A',event_date:'2026-12-09',contact:'demo@example.com',secret:'small family photo',image:null,status:'open'},
 {id:'D-102',kind:'found',title:'Leather wallet',category:'Wallet',description:'Found a dark black leather wallet near the library entrance.',location:'Library, Block A',event_date:'2026-12-09',contact:'finder@example.com',secret:'',image:null,status:'open'},
